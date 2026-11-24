@@ -5,7 +5,31 @@
     <link>https://www.youtube.com/</link>
     <description>Regular videos from the YouTube channels monitored by Hermes Agent. YouTube Shorts are excluded.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 21 Nov 2026 08:01:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 08:01:26 GMT</lastBuildDate>
+    <item>
+      <title>Virtual Domain-Driven Design — I Reused the Logic That Worked and the Numbers Doubled</title>
+      <link>https://www.youtube.com/watch?v=_tmi57Gy6qk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=_tmi57Gy6qk</guid>
+      <description>Video from Virtual Domain-Driven Design: I Reused the Logic That Worked and the Numbers Doubled</description>
+      <author>Virtual Domain-Driven Design</author>
+      <pubDate>Tue, 24 Nov 2026 07:15:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>Roberto Trizio — Gesù Cristo. Tutta la vita del Messia</title>
+      <link>https://www.youtube.com/watch?v=9uWPndN9eCU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=9uWPndN9eCU</guid>
+      <description>Video from Roberto Trizio: Gesù Cristo. Tutta la vita del Messia</description>
+      <author>Roberto Trizio</author>
+      <pubDate>Mon, 23 Nov 2026 20:00:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>Club Carter Radio — I collected some really good songs for you | Club Carter Radio #89</title>
+      <link>https://www.youtube.com/watch?v=rrwtuHhBMbs</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=rrwtuHhBMbs</guid>
+      <description>Video from Club Carter Radio: I collected some really good songs for you | Club Carter Radio #89</description>
+      <author>Club Carter Radio</author>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Event Modeling / Event Sourcing applied — How to Event Model complex UIs</title>
       <link>https://www.youtube.com/watch?v=sK9wYn3aACM</link>
