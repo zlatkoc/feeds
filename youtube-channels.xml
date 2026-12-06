@@ -5,7 +5,23 @@
     <link>https://www.youtube.com/</link>
     <description>Regular videos from the YouTube channels monitored by Hermes Agent. YouTube Shorts are excluded.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:01:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:01:24 GMT</lastBuildDate>
+    <item>
+      <title>Domain-Driven Design Europe — When the Domain Is Fuzzy, the UI Pays the Price by Frances Sun - DDD Europe 2026</title>
+      <link>https://www.youtube.com/watch?v=euDO5exWS24</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=euDO5exWS24</guid>
+      <description>Video from Domain-Driven Design Europe: When the Domain Is Fuzzy, the UI Pays the Price by Frances Sun - DDD Europe 2026</description>
+      <author>Domain-Driven Design Europe</author>
+      <pubDate>Sat, 05 Dec 2026 23:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Event Modeling / Event Sourcing applied — Stop Mocking Your Tests: Test Behavior, Not Infrastructure</title>
+      <link>https://www.youtube.com/watch?v=pvd5TMHoFME</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=pvd5TMHoFME</guid>
+      <description>Video from Event Modeling / Event Sourcing applied: Stop Mocking Your Tests: Test Behavior, Not Infrastructure</description>
+      <author>Event Modeling / Event Sourcing applied</author>
+      <pubDate>Sat, 05 Dec 2026 13:31:43 GMT</pubDate>
+    </item>
     <item>
       <title>Event Modeling / Event Sourcing applied — Think before you build a Software Factory</title>
       <link>https://www.youtube.com/watch?v=tQHU-joewaw</link>
