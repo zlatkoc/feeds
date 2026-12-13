@@ -5,7 +5,23 @@
     <link>https://www.youtube.com/</link>
     <description>Regular videos from the YouTube channels monitored by Hermes Agent. YouTube Shorts are excluded.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:00:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:01:36 GMT</lastBuildDate>
+    <item>
+      <title>Domain-Driven Design Europe — Going by the book and failing with DDD by Marijn Huizendveld - DDD Europe 2026</title>
+      <link>https://www.youtube.com/watch?v=LO9fnuT5eFU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=LO9fnuT5eFU</guid>
+      <description>Video from Domain-Driven Design Europe: Going by the book and failing with DDD by Marijn Huizendveld - DDD Europe 2026</description>
+      <author>Domain-Driven Design Europe</author>
+      <pubDate>Sat, 12 Dec 2026 23:00:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Roberto Trizio — Lucio Cornelio Silla: il generale più spaventoso di Roma</title>
+      <link>https://www.youtube.com/watch?v=0eWegFa1O8A</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=0eWegFa1O8A</guid>
+      <description>Video from Roberto Trizio: Lucio Cornelio Silla: il generale più spaventoso di Roma</description>
+      <author>Roberto Trizio</author>
+      <pubDate>Sat, 12 Dec 2026 20:00:11 GMT</pubDate>
+    </item>
     <item>
       <title>Event Modeling / Event Sourcing applied — Is Agile Dead? I think you just stopped talking</title>
       <link>https://www.youtube.com/watch?v=eRZmmdRKOwo</link>
